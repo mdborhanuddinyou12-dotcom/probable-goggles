@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "identifier": "com.mdborhanuddin.repo",
+  "name": "Borhan Repo",
+  "description": "Only ios borhan",
+  "accentColor": "#008080",
+  "icon": "icon.png",
+  "packages": [
+    {
+      "identifier": "Xbp",
+      "name": "assetindexer",
+      "author": "mdborhanuddin",
+      "version": "1.0.0",
+      "summary": "One-line summary",
+      "description": "Full description of this app",
+      "category": "Game",
+      "tags": ["Game"],
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "download": "assetindexer.U6Zffc4YIR3DslNj3cXvYGAqz58_3D",
+      "sha256": "26dcf2e2c7a44ea75f0ec455637cfe61a74caf9cbac91f234b76ddb1e030d88c",
+      "size": 46096,
+      "supportedOS": [{ "minimum": "15.0", "maximum": "99.0" }],
+      "featured": true,
+      "isPrivate": false,
+      "icon": "icon.png",
+      "screenshots": []
+    }
+  ]
+}
